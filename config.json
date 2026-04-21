@@ -1,0 +1,7 @@
+{
+  "pipelines": [
+    "weather_pipeline",
+    "news_pipeline",
+    "crypto_pipeline"
+  ]
+}
